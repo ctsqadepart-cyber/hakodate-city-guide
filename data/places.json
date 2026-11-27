@@ -1,0 +1,1563 @@
+{
+  "title": "北海道・函館",
+  "overview": {
+    "center": [
+      140.9345,
+      41.835
+    ],
+    "span": 49000,
+    "depth": 30400
+  },
+  "areas": [
+    {
+      "id": "motomachi",
+      "names": {
+        "zh-Hant": "元町・函館山",
+        "ja": "元町・函館山",
+        "en": "Motomachi & Mt. Hakodate"
+      },
+      "marker": [
+        140.706,
+        41.7588
+      ],
+      "mode": "aerial",
+      "stops": [
+        "mount-hakodate",
+        "orthodox",
+        "hachiman-zaka",
+        "old-public-hall"
+      ],
+      "view": {
+        "center": [
+          140.7081,
+          41.7626
+        ],
+        "span": 1280,
+        "depth": 1030
+      },
+      "segments": [
+        [
+          [
+            140.7046412,
+            41.7594299
+          ],
+          [
+            140.7104,
+            41.7605
+          ],
+          [
+            140.71218,
+            41.76198
+          ],
+          [
+            140.71225,
+            41.76281
+          ]
+        ],
+        [
+          [
+            140.71225,
+            41.76281
+          ],
+          [
+            140.71215,
+            41.76319
+          ],
+          [
+            140.7117728,
+            41.7637939
+          ]
+        ],
+        [
+          [
+            140.7117728,
+            41.7637939
+          ],
+          [
+            140.7107,
+            41.76426
+          ],
+          [
+            140.7089208,
+            41.7650377
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "bay",
+      "names": {
+        "zh-Hant": "港灣・站前",
+        "ja": "ベイ・駅前",
+        "en": "Bay & Station"
+      },
+      "marker": [
+        140.725,
+        41.7738
+      ],
+      "mode": "walk",
+      "stops": [
+        "red-brick",
+        "mashu-maru",
+        "morning-market"
+      ],
+      "view": {
+        "center": [
+          140.72072,
+          41.76978
+        ],
+        "span": 1320,
+        "depth": 1070
+      },
+      "segments": [
+        [
+          [
+            140.7164492,
+            41.7661843
+          ],
+          [
+            140.71585,
+            41.76691
+          ],
+          [
+            140.71895,
+            41.76947
+          ],
+          [
+            140.72181,
+            41.77158
+          ],
+          [
+            140.72166,
+            41.77288
+          ]
+        ],
+        [
+          [
+            140.72166,
+            41.77288
+          ],
+          [
+            140.72273,
+            41.77278
+          ],
+          [
+            140.72424,
+            41.77247
+          ],
+          [
+            140.72522,
+            41.7724
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "goryokaku",
+      "names": {
+        "zh-Hant": "五稜郭",
+        "ja": "五稜郭",
+        "en": "Goryōkaku"
+      },
+      "marker": [
+        140.756,
+        41.7998
+      ],
+      "mode": "walk",
+      "stops": [
+        "goryokaku-tower",
+        "goryokaku-park",
+        "magistrate"
+      ],
+      "view": {
+        "center": [
+          140.7564,
+          41.79673
+        ],
+        "span": 990,
+        "depth": 785
+      },
+      "segments": [
+        [
+          [
+            140.754021,
+            41.794767
+          ],
+          [
+            140.75463,
+            41.795
+          ],
+          [
+            140.7553,
+            41.79565
+          ],
+          [
+            140.75586,
+            41.7962
+          ],
+          [
+            140.755782,
+            41.797148
+          ]
+        ],
+        [
+          [
+            140.755782,
+            41.797148
+          ],
+          [
+            140.75624,
+            41.79698
+          ],
+          [
+            140.757048,
+            41.796812
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "yunokawa",
+      "names": {
+        "zh-Hant": "湯之川",
+        "ja": "湯の川",
+        "en": "Yunokawa"
+      },
+      "marker": [
+        140.8105,
+        41.7824
+      ],
+      "mode": "aerial",
+      "stops": [
+        "tropical-garden",
+        "yunokawa-onsen",
+        "yukura",
+        "trappistine"
+      ],
+      "view": {
+        "center": [
+          140.8044,
+          41.7807
+        ],
+        "span": 4000,
+        "depth": 2040
+      },
+      "segments": [
+        [
+          [
+            140.789501,
+            41.774006
+          ],
+          [
+            140.78745,
+            41.77663
+          ],
+          [
+            140.785677,
+            41.779558
+          ]
+        ],
+        [
+          [
+            140.785677,
+            41.779558
+          ],
+          [
+            140.789,
+            41.78049
+          ],
+          [
+            140.790827,
+            41.781847
+          ]
+        ],
+        [
+          [
+            140.790827,
+            41.781847
+          ],
+          [
+            140.8026,
+            41.7854
+          ],
+          [
+            140.81665,
+            41.78629
+          ],
+          [
+            140.822458,
+            41.787859
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "north",
+      "names": {
+        "zh-Hant": "函館北部",
+        "ja": "函館北部",
+        "en": "Northern Hakodate"
+      },
+      "marker": [
+        140.7711,
+        41.8342
+      ],
+      "mode": "aerial",
+      "stops": [
+        "shiryokaku",
+        "sasanagare-dam"
+      ],
+      "view": {
+        "center": [
+          140.7714,
+          41.8299
+        ],
+        "span": 1550,
+        "depth": 1530
+      },
+      "segments": [
+        [
+          [
+            140.770765,
+            41.825377
+          ],
+          [
+            140.77209,
+            41.8302
+          ],
+          [
+            140.771949,
+            41.834479
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "east",
+      "names": {
+        "zh-Hant": "戶井・惠山・椴法華",
+        "ja": "戸井・恵山・椴法華",
+        "en": "Toi, Esan & Todohokke"
+      },
+      "marker": [
+        141.145,
+        41.7942
+      ],
+      "mode": "aerial",
+      "stops": [
+        "toi",
+        "esan",
+        "esan-lighthouse",
+        "mizunashi"
+      ],
+      "view": {
+        "center": [
+          141.077,
+          41.761
+        ],
+        "span": 23500,
+        "depth": 14200
+      },
+      "segments": [
+        [
+          [
+            140.9633352,
+            41.7111173
+          ],
+          [
+            141.0157,
+            41.726
+          ],
+          [
+            141.0848,
+            41.761
+          ],
+          [
+            141.139,
+            41.791
+          ],
+          [
+            141.165371,
+            41.803979
+          ]
+        ],
+        [
+          [
+            141.165371,
+            41.803979
+          ],
+          [
+            141.1745,
+            41.8079
+          ],
+          [
+            141.183611,
+            41.815278
+          ]
+        ],
+        [
+          [
+            141.183611,
+            41.815278
+          ],
+          [
+            141.1852,
+            41.8146
+          ],
+          [
+            141.184333,
+            41.811111
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "jomon",
+      "names": {
+        "zh-Hant": "南茅部・繩文遺址",
+        "ja": "南茅部・縄文遺跡",
+        "en": "Minamikayabe & Jōmon sites"
+      },
+      "marker": [
+        140.939,
+        41.947
+      ],
+      "mode": "aerial",
+      "stops": [
+        "jomon-center",
+        "ofune"
+      ],
+      "view": {
+        "center": [
+          140.935,
+          41.9432
+        ],
+        "span": 4000,
+        "depth": 4220
+      },
+      "segments": [
+        [
+          [
+            140.94475,
+            41.927921
+          ],
+          [
+            140.9401,
+            41.9382
+          ],
+          [
+            140.9308,
+            41.9495
+          ],
+          [
+            140.925444,
+            41.957694
+          ]
+        ]
+      ]
+    }
+  ],
+  "photoCredits": {
+    "red-brick": {
+      "file": "red-brick.webp",
+      "title": "Kanemori Red Brick Warehouse in blue hour.jpg",
+      "author": "掬茶",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Kanemori_Red_Brick_Warehouse_in_blue_hour.jpg",
+      "alt": {
+        "zh-Hant": "藍調時刻亮起暖光的金森紅磚倉庫",
+        "ja": "薄暮に暖かな照明が灯る金森赤レンガ倉庫",
+        "en": "Kanemori Red Brick Warehouses illuminated at blue hour"
+      },
+      "time": "night"
+    },
+    "red-brick-day": {
+      "file": "red-brick-day.webp",
+      "title": "Kanemori Red Brick Warehouse Hakodate Hokkaido pref Japan04n.jpg",
+      "author": "663highland",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "source": "https://commons.wikimedia.org/wiki/File:Kanemori_Red_Brick_Warehouse_Hakodate_Hokkaido_pref_Japan04n.jpg",
+      "alt": {
+        "zh-Hant": "日光下沿港灣排列的金森紅磚倉庫",
+        "ja": "日差しを受けて岸壁に並ぶ金森赤レンガ倉庫",
+        "en": "Kanemori Red Brick Warehouses along the harbor in daylight"
+      }
+    },
+    "red-brick-night": {
+      "file": "red-brick-night.webp",
+      "title": "Kanemori Red Brick Warehouse Hakodate Hokkaido pref Japan12s5.jpg",
+      "author": "663highland",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "source": "https://commons.wikimedia.org/wiki/File:Kanemori_Red_Brick_Warehouse_Hakodate_Hokkaido_pref_Japan12s5.jpg",
+      "alt": {
+        "zh-Hant": "夜間的金森紅磚倉庫與沿街燈火",
+        "ja": "夜の金森赤レンガ倉庫と通りの明かり",
+        "en": "Kanemori Red Brick Warehouses and street lamps after dark"
+      },
+      "time": "night"
+    },
+    "morning-market": {
+      "file": "morning-market.webp",
+      "title": "Hakodate Morning Market Square 01.JPG",
+      "author": "Abasaa",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "source": "https://commons.wikimedia.org/wiki/File:Hakodate_Morning_Market_Square_01.JPG",
+      "alt": {
+        "zh-Hant": "函館朝市廣場的入口與招牌",
+        "ja": "函館朝市ひろばの入口と看板",
+        "en": "Entrance and signs at Hakodate Morning Market Square"
+      }
+    },
+    "morning-market-interior": {
+      "file": "morning-market-interior.webp",
+      "title": "Hakodate Morning Market, Hakodate Asaichi, Hakodate, 2014.jpg",
+      "author": "bryan...",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Hakodate_Morning_Market,_Hakodate_Asaichi,_Hakodate,_2014.jpg",
+      "alt": {
+        "zh-Hant": "函館朝市室內走道兩側的海產攤位",
+        "ja": "函館朝市の屋内通路に並ぶ海産物の売り場",
+        "en": "Seafood stalls lining an indoor aisle at Hakodate Morning Market"
+      }
+    },
+    "mashu-maru": {
+      "file": "mashu-maru.webp",
+      "title": "Museum ship Mashu Maru at Hakodate in May 2024.jpg",
+      "author": "掬茶",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Museum_ship_Mashu_Maru_at_Hakodate_in_May_2024.jpg",
+      "alt": {
+        "zh-Hant": "停泊在函館舊碼頭的藍白色摩周丸",
+        "ja": "函館の旧桟橋に係留された青と白の摩周丸",
+        "en": "The blue-and-white Mashu Maru moored at the former Hakodate ferry pier"
+      }
+    },
+    "mashu-maru-night": {
+      "file": "mashu-maru-night.webp",
+      "title": "Mashu Maru (1965) at night.jpg",
+      "author": "掬茶",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Mashu_Maru_(1965)_at_night.jpg",
+      "alt": {
+        "zh-Hant": "夜色中的摩周丸和碼頭燈火",
+        "ja": "夜の岸壁と明かりが灯る摩周丸",
+        "en": "Mashu Maru beside the illuminated pier at night"
+      },
+      "time": "night"
+    },
+    "mount-hakodate": {
+      "file": "mount-hakodate.webp",
+      "title": "2017-04-28 View from Mount Hakodate at night.jpg",
+      "author": "Perry Li",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:2017-04-28_View_from_Mount_Hakodate_at_night.jpg",
+      "alt": {
+        "zh-Hant": "從函館山俯瞰藍調時刻的城市、函館灣與津輕海峽",
+        "ja": "函館山から望む薄暮の市街、函館湾と津軽海峡",
+        "en": "Hakodate at blue hour, between Hakodate Bay and the Tsugaru Strait, from Mount Hakodate"
+      },
+      "time": "night"
+    },
+    "mount-hakodate-evening": {
+      "file": "mount-hakodate-evening.webp",
+      "title": "Evening view of Hakodate city from Mount Hakodate.jpg",
+      "author": "User:Satellizer",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Evening_view_of_Hakodate_city_from_Mount_Hakodate.jpg",
+      "alt": {
+        "zh-Hant": "函館山展望台俯瞰港灣與市區的傍晚燈火",
+        "ja": "函館山展望台から一望する港と市街の夕景",
+        "en": "Evening lights across the harbor and streets from Mount Hakodate Observatory"
+      }
+    },
+    "mount-hakodate-night": {
+      "file": "mount-hakodate-night.webp",
+      "title": "Cityscape of Hakodate City, Hokkaido, 2016.jpg",
+      "author": "chinnian",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Cityscape_of_Hakodate_City,_Hokkaido,_2016.jpg",
+      "alt": {
+        "zh-Hant": "深夜從函館山看見沿半島伸展的城燈",
+        "ja": "函館山から見下ろす半島に連なる街の夜景",
+        "en": "City lights tracing the peninsula at night, viewed from Mount Hakodate"
+      },
+      "time": "night"
+    },
+    "hachiman-zaka": {
+      "file": "hachiman-zaka.webp",
+      "title": "Hakodate Hachiman-zaka 2024.jpg",
+      "author": "MaedaAkihiko",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Hakodate_Hachiman-zaka_2024.jpg",
+      "alt": {
+        "zh-Hant": "從八幡坂頂往函館港望去的石板坡道",
+        "ja": "八幡坂の上から函館港を望む石畳の坂道",
+        "en": "The stone-paved Hachiman-zaka slope viewed downhill toward Hakodate Harbor"
+      }
+    },
+    "old-public-hall": {
+      "file": "old-public-hall.webp",
+      "title": "Old public hall of Hakodate Ward 20240505.jpg",
+      "author": "掬茶",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Old_public_hall_of_Hakodate_Ward_20240505.jpg",
+      "alt": {
+        "zh-Hant": "基坂旁藍灰牆面與黃色飾邊的舊函館區公會堂",
+        "ja": "基坂近くの青灰色と黄色が目を引く旧函館区公会堂",
+        "en": "The blue-gray and yellow Old Public Hall of Hakodate Ward near Motoi-zaka"
+      }
+    },
+    "orthodox": {
+      "file": "orthodox.webp",
+      "title": "Hakodate Orthodox Church May 2016 2.jpg",
+      "author": "Alexander Klink",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Hakodate_Orthodox_Church_May_2016_2.jpg",
+      "alt": {
+        "zh-Hant": "函館哈利斯特斯正教會的白牆、綠色圓頂與鐘塔",
+        "ja": "函館ハリストス正教会の白壁、緑の小塔と鐘楼",
+        "en": "White walls, green domes and bell tower of Hakodate Orthodox Church"
+      }
+    },
+    "goryokaku-tower": {
+      "file": "goryokaku-tower.webp",
+      "title": "Goryokaku Tower Hakodate Hokkaido Japan01n.jpg",
+      "author": "663highland",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "source": "https://commons.wikimedia.org/wiki/File:Goryokaku_Tower_Hakodate_Hokkaido_Japan01n.jpg",
+      "alt": {
+        "zh-Hant": "五稜郭塔的白色塔身與五角形展望層",
+        "ja": "五稜郭タワーの白い塔と五角形の展望フロア",
+        "en": "The white Goryōkaku Tower and its pentagonal observation deck"
+      }
+    },
+    "goryokaku-park": {
+      "file": "goryokaku-park.webp",
+      "title": "Hakodate Goryokaku Panorama 1.JPG",
+      "author": "Keihin nike",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Hakodate_Goryokaku_Panorama_1.JPG",
+      "alt": {
+        "zh-Hant": "由高處俯瞰五稜郭的星形護城河和周邊市區",
+        "ja": "上空から見た五稜郭の星形の堀と市街地",
+        "en": "An elevated view of Goryōkaku’s star-shaped moat and the surrounding city"
+      }
+    },
+    "magistrate": {
+      "file": "magistrate.webp",
+      "title": "Hakodate Magistrates Office Hakodate Hokkaido Japan11n.jpg",
+      "author": "663highland",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "source": "https://commons.wikimedia.org/wiki/File:Hakodate_Magistrates_Office_Hakodate_Hokkaido_Japan11n.jpg",
+      "alt": {
+        "zh-Hant": "五稜郭內復原的箱館奉行所木造外觀",
+        "ja": "五稜郭内に復元された箱館奉行所の木造の外観",
+        "en": "The timber exterior of the reconstructed Hakodate Magistrate’s Office"
+      }
+    },
+    "yunokawa-onsen": {
+      "file": "yunokawa-onsen.webp",
+      "title": "Yunokawa Onsen Footbath.jpg",
+      "author": "OraMAAG",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Yunokawa_Onsen_Footbath.jpg",
+      "alt": {
+        "zh-Hant": "湯之川溫泉站附近的有頂足湯",
+        "ja": "湯の川温泉電停近くにある屋根付きの足湯",
+        "en": "The covered public footbath near the Yunokawa Onsen tram stop"
+      }
+    },
+    "tropical-garden": {
+      "file": "tropical-garden.webp",
+      "title": "Hakodate Tropical Botanical Garden.JPG",
+      "author": "Sakaori",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Hakodate_Tropical_Botanical_Garden.JPG",
+      "alt": {
+        "zh-Hant": "函館市熱帶植物園的玻璃溫室",
+        "ja": "函館市熱帯植物園のガラス張りの温室",
+        "en": "The glasshouse at Hakodate Tropical Botanical Garden"
+      }
+    },
+    "yukura": {
+      "file": "yukura.webp",
+      "title": "Yukura Shrine in May 2024.jpg",
+      "author": "掬茶",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Yukura_Shrine_in_May_2024.jpg",
+      "alt": {
+        "zh-Hant": "湯倉神社境內的鳥居與社殿",
+        "ja": "湯倉神社の鳥居と社殿",
+        "en": "The shrine gate and buildings at Yukura Shrine"
+      }
+    },
+    "trappistine": {
+      "file": "trappistine.webp",
+      "title": "Trappistine Convent 202405.jpg",
+      "author": "掬茶",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Trappistine_Convent_202405.jpg",
+      "alt": {
+        "zh-Hant": "函館特拉普斯汀修道院的紅磚建築與庭園",
+        "ja": "函館のトラピスチヌ修道院のレンガ造りの建物と庭園",
+        "en": "The brick buildings and grounds of Hakodate’s Trappistine Convent"
+      }
+    },
+    "shiryokaku": {
+      "file": "shiryokaku.webp",
+      "title": "Shiryoukaku004.jpg",
+      "author": "Satoshin at Japanese Wikipedia",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Shiryoukaku004.jpg",
+      "alt": {
+        "zh-Hant": "四稜郭留下的草地與土壘",
+        "ja": "四稜郭跡に残る草地と土塁",
+        "en": "The grassy earthworks that remain at Shiryōkaku Fort"
+      }
+    },
+    "sasanagare-dam": {
+      "file": "sasanagare-dam.webp",
+      "title": "Sasanagare Dam 2005-10-31 12-44-42 Mon.jpg",
+      "author": "Damsuki",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "source": "https://commons.wikimedia.org/wiki/File:Sasanagare_Dam_2005-10-31_12-44-42_Mon.jpg",
+      "alt": {
+        "zh-Hant": "從前庭望見笹流大壩的混凝土扶壁",
+        "ja": "前庭から見た笹流ダムのコンクリート扶壁",
+        "en": "Concrete buttresses of Sasanagare Dam seen from the forecourt"
+      }
+    },
+    "toi": {
+      "file": "toi.webp",
+      "title": "戸井線遺構.jpg",
+      "author": "橄欖岩",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:%E6%88%B8%E4%BA%95%E7%B7%9A%E9%81%BA%E6%A7%8B.jpg",
+      "alt": {
+        "zh-Hant": "汐首燈塔下方山坡的舊戶井線混凝土拱橋",
+        "ja": "汐首岬灯台の下に残る旧戸井線のコンクリートアーチ橋",
+        "en": "The concrete arches of the former Toi railway below Cape Shiokubi Lighthouse"
+      }
+    },
+    "esan": {
+      "file": "esan.webp",
+      "title": "Mount E, Hokkaido, Japan 27-Aug-2016.jpg",
+      "author": "皓月旗",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Mount_E,_Hokkaido,_Japan_27-Aug-2016.jpg",
+      "alt": {
+        "zh-Hant": "從津輕海峽望向惠山火山和伸入海中的惠山岬",
+        "ja": "津軽海峡から望む火山の恵山と海に突き出す恵山岬",
+        "en": "Mount Esan and its cape viewed from the Tsugaru Strait"
+      }
+    },
+    "esan-lighthouse": {
+      "file": "esan-lighthouse.webp",
+      "title": "CAPE ESAN LIGHTHOUSE.JPG",
+      "author": "Highten31",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:CAPE_ESAN_LIGHTHOUSE.JPG",
+      "alt": {
+        "zh-Hant": "椴法華海岬上的惠山岬白色燈塔",
+        "ja": "椴法華の岬に立つ白い恵山岬灯台",
+        "en": "The white Cape Esan Lighthouse on the Todohokke headland"
+      }
+    },
+    "mizunashi": {
+      "file": "mizunashi.webp",
+      "title": "Mizunasi kaihin spa2009.jpg",
+      "author": "Soica2001",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "source": "https://commons.wikimedia.org/wiki/File:Mizunasi_kaihin_spa2009.jpg",
+      "alt": {
+        "zh-Hant": "水無海濱溫泉位於惠山岬岩岸與海水之間",
+        "ja": "恵山岬の岩場と海の間にある水無海浜温泉",
+        "en": "Mizunashi hot spring between the rocks and the sea at Cape Esan"
+      }
+    },
+    "mizunashi-low-tide": {
+      "file": "mizunashi-low-tide.webp",
+      "title": "Mizunasi kaihin spa kantyou.jpg",
+      "author": "Soica2001",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "source": "https://commons.wikimedia.org/wiki/File:Mizunasi_kaihin_spa_kantyou.jpg",
+      "alt": {
+        "zh-Hant": "退潮時露出的水無海濱溫泉岩岸浴池",
+        "ja": "干潮時に姿を現す水無海浜温泉の岩場の浴槽",
+        "en": "The rocky bathing pool at Mizunashi hot spring exposed at low tide"
+      }
+    },
+    "kakinoshima-view": {
+      "file": "kakinoshima-view.webp",
+      "title": "Kakinoshima Site (distant view) 01.jpg",
+      "author": "Indiana jo",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Kakinoshima_Site_(distant_view)_01.jpg",
+      "alt": {
+        "zh-Hant": "繩文文化交流中心附近的垣之島遺址遠景",
+        "ja": "縄文文化交流センターに隣接する垣ノ島遺跡の遠景",
+        "en": "A distant view of Kakinoshima Site next to the Jomon Culture Center"
+      }
+    },
+    "jomon-center": {
+      "file": "jomon-center.webp",
+      "title": "Hakodate Jomon Culture Center.jpg",
+      "author": "Indiana jo",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Hakodate_Jomon_Culture_Center.jpg",
+      "alt": {
+        "zh-Hant": "南茅部的函館市繩文文化交流中心外觀",
+        "ja": "南茅部にある函館市縄文文化交流センターの外観",
+        "en": "Exterior of the Hakodate Jomon Culture Center in Minamikayabe"
+      }
+    },
+    "ofune": {
+      "file": "ofune.webp",
+      "title": "Ōfune Site 04.jpg",
+      "author": "Indiana jo",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%C5%8Cfune_Site_04.jpg",
+      "alt": {
+        "zh-Hant": "大船遺址重現的繩文時代半地穴建築木架",
+        "ja": "大船遺跡に再現された竪穴建物の木組み",
+        "en": "A reconstructed wooden frame of a Jomon pit building at the Ofune Site"
+      }
+    },
+    "ofune-archaeology": {
+      "file": "ofune-archaeology.webp",
+      "title": "Ōfune Site 03.jpg",
+      "author": "Indiana jo",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%C5%8Cfune_Site_03.jpg",
+      "alt": {
+        "zh-Hant": "大船遺址的考古遺構與現地說明牌",
+        "ja": "大船遺跡の遺構と案内板",
+        "en": "Archaeological remains and an interpretive sign at the Ofune Site"
+      }
+    }
+  },
+  "stops": [
+    {
+      "id": "mount-hakodate",
+      "area": "motomachi",
+      "coordinates": [
+        140.7046412,
+        41.7594299
+      ],
+      "source": "https://www.hakobura.jp/spots/468",
+      "zh-Hant": {
+        "name": "函館山展望台",
+        "type": "山景展望",
+        "subtitle": "兩道海岸線之間的城燈",
+        "story": "從展望台望出去，函館市街沿狹長陸地伸展，左側是函館灣，右側是津輕海峽。天色轉暗時，港區、街道與沿岸的燈火逐漸連成一片。搭纜車從山腳上行，途中也能看見市街與海灣的輪廓。"
+      },
+      "ja": {
+        "name": "函館山展望台",
+        "type": "山からの眺め",
+        "subtitle": "二つの海岸線に挟まれた街の灯",
+        "story": "展望台からは、細長い陸地に延びる函館の街並みが見渡せます。左手に函館湾、右手に津軽海峡が広がり、日が暮れると港や街路の明かりが海岸線を浮かび上がらせます。麓からのロープウェイでも、街と湾の輪郭が次第に見えてきます。"
+      },
+      "en": {
+        "name": "Mount Hakodate Observatory",
+        "type": "Mountain panorama",
+        "subtitle": "City lights between two shores",
+        "story": "From the summit deck, Hakodate stretches along a narrow strip of land between Hakodate Bay to the left and the Tsugaru Strait to the right. After dusk, lights trace the streets, docks and coastline. The same geography gradually comes into view from the ropeway on the way up."
+      },
+      "thumbnail": "mount-hakodate-thumb.webp",
+      "photos": [
+        "mount-hakodate",
+        "mount-hakodate-evening"
+      ],
+      "nightPhoto": "mount-hakodate-night"
+    },
+    {
+      "id": "orthodox",
+      "area": "motomachi",
+      "coordinates": [
+        140.71225,
+        41.76281
+      ],
+      "source": "https://www.hakobura.jp/spots/524",
+      "zh-Hant": {
+        "name": "函館哈利斯特斯正教會",
+        "type": "歷史建築",
+        "subtitle": "元町的白牆與綠色圓頂",
+        "story": "第一座聖堂於 1860 年作為俄國領事館的附屬禮拜堂興建，之後由聖尼古拉作為在日本傳教的據點。現存的復活聖堂於 1916 年重建，白色牆面、綠色銅屋頂與鐘聲是元町有辨識度的景象。"
+      },
+      "ja": {
+        "name": "函館ハリストス正教会",
+        "type": "歴史的建造物",
+        "subtitle": "元町の白壁と緑の小塔",
+        "story": "初代聖堂は1860年にロシア領事館の付属聖堂として建てられ、のちに聖ニコライが日本での布教の拠点としました。現存する復活聖堂は1916年の再建です。白壁、緑の銅板屋根、そして鐘の音が元町に独特の風情を添えています。"
+      },
+      "en": {
+        "name": "Hakodate Orthodox Church",
+        "type": "Historic architecture",
+        "subtitle": "Motomachi’s white walls and green domes",
+        "story": "The first chapel was built in 1860 for the Russian consulate. Saint Nicholas later used it as a base for his mission in Japan. The present Church of the Resurrection dates from 1916, and its white walls, green copper roofs and bells distinguish the church district in Motomachi."
+      },
+      "thumbnail": "orthodox-thumb.webp",
+      "photos": [
+        "orthodox"
+      ]
+    },
+    {
+      "id": "hachiman-zaka",
+      "area": "motomachi",
+      "coordinates": [
+        140.7117728,
+        41.7637939
+      ],
+      "source": "https://www.hakobura.jp/spots/478",
+      "zh-Hant": {
+        "name": "八幡坂",
+        "type": "坡道街景",
+        "subtitle": "從元町看函館港",
+        "story": "八幡坂從函館山腳的元町一路向港口下降。站在坡頂朝海望去，街樹與路面形成筆直的視線，遠處可見停泊的摩周丸。這條坡道據說因坂頂昔日曾有函館八幡宮而得名。"
+      },
+      "ja": {
+        "name": "八幡坂",
+        "type": "坂道の景観",
+        "subtitle": "元町から函館港へ",
+        "story": "函館山の麓にある元町から港へ下る坂です。坂上から海へ視線を向けると、並木と路面が港までまっすぐ続き、遠くに摩周丸が見えます。坂の上に函館八幡宮があったことが、名の由来と伝えられています。"
+      },
+      "en": {
+        "name": "Hachiman-zaka Slope",
+        "type": "Hillside streetscape",
+        "subtitle": "A straight view down to the harbor",
+        "story": "This slope descends from Motomachi at the foot of Mount Hakodate. Viewed from the top, the trees and road lead the eye straight toward the harbor and the moored Mashu Maru. Its name is traditionally linked to Hakodate Hachiman Shrine, once located at the top."
+      },
+      "thumbnail": "hachiman-zaka-thumb.webp",
+      "photos": [
+        "hachiman-zaka"
+      ]
+    },
+    {
+      "id": "old-public-hall",
+      "area": "motomachi",
+      "coordinates": [
+        140.7089208,
+        41.7650377
+      ],
+      "source": "https://www.hakobura.jp/spots/512",
+      "zh-Hant": {
+        "name": "舊函館區公會堂",
+        "type": "歷史建築",
+        "subtitle": "基坂頂端的藍灰與黃色",
+        "story": "1907 年的大火燒毀了原有集會所，新公會堂由商人相馬哲平與居民等捐助，於 1910 年落成。這棟木造建築保存了藍灰與黃色的立面，以及面向函館港的陽台，是日本國家指定的重要文化財。"
+      },
+      "ja": {
+        "name": "旧函館区公会堂",
+        "type": "歴史的建造物",
+        "subtitle": "基坂を見下ろす青灰色と黄色の館",
+        "story": "1907年の大火で町会所が焼失した後、商人の相馬哲平や住民らの寄付を受けて1910年に完成しました。木造の建物には青灰色と黄色の外観や、函館港に面したバルコニーが残り、国の重要文化財に指定されています。"
+      },
+      "en": {
+        "name": "Old Public Hall of Hakodate Ward",
+        "type": "Historic architecture",
+        "subtitle": "Blue-gray and yellow above Motoi-zaka",
+        "story": "After fire destroyed the former meeting hall in 1907, donations from merchant Teppei Sōma and residents helped fund this building, completed in 1910. Today the wooden hall retains its blue-gray and yellow facade and harbor-facing balcony. It is a nationally designated Important Cultural Property."
+      },
+      "thumbnail": "old-public-hall-thumb.webp",
+      "photos": [
+        "old-public-hall"
+      ]
+    },
+    {
+      "id": "red-brick",
+      "area": "bay",
+      "coordinates": [
+        140.7164492,
+        41.7661843
+      ],
+      "source": "https://www.hakobura.jp/spots/899",
+      "zh-Hant": {
+        "name": "金森紅磚倉庫",
+        "type": "港灣歷史",
+        "subtitle": "倉庫沿岸的紅磚街景",
+        "story": "金森的倉儲事業始於 1887 年。1907 年函館大火燒毀多棟倉庫，今天看到的紅磚建築是 1909 年重建的。部分舊倉庫改為商店與展演空間，沿著岸邊散步時，仍能看出過去貨物從海上進城的路徑。"
+      },
+      "ja": {
+        "name": "金森赤レンガ倉庫",
+        "type": "港の歴史",
+        "subtitle": "岸壁に並ぶ赤レンガ",
+        "story": "金森が倉庫業を始めたのは1887年。1907年の函館大火で多くの倉庫が焼失し、現存する赤レンガ倉庫は1909年に再建されました。一部は商店や催事会場となり、岸壁には港町の物流を支えた倉庫の姿が残っています。"
+      },
+      "en": {
+        "name": "Kanemori Red Brick Warehouses",
+        "type": "Harbor heritage",
+        "subtitle": "Brick warehouses along the quay",
+        "story": "Kanemori entered the warehousing business in 1887. Fire destroyed several buildings in 1907, and the red-brick warehouses seen today were rebuilt in 1909. Some now house shops and event spaces, while their position along the quay recalls their role in supplying the port city."
+      },
+      "thumbnail": "red-brick-thumb.webp",
+      "photos": [
+        "red-brick",
+        "red-brick-day"
+      ],
+      "nightPhoto": "red-brick-night"
+    },
+    {
+      "id": "mashu-maru",
+      "area": "bay",
+      "coordinates": [
+        140.72166,
+        41.77288
+      ],
+      "source": "https://www.hakobura.jp/features/263",
+      "zh-Hant": {
+        "name": "摩周丸紀念館",
+        "type": "港灣博物館",
+        "subtitle": "青函鐵路渡輪",
+        "story": "摩周丸曾在函館與青森之間運送旅客與鐵路貨車，直到青函連絡船於 1988 年停航。現在船身停泊於函館站附近的舊碼頭，保留駕駛台、無線電通信室與船運資料，記錄青函隧道開通前跨海運輸的歷史。"
+      },
+      "ja": {
+        "name": "青函連絡船記念館 摩周丸",
+        "type": "港の博物館",
+        "subtitle": "青函連絡船の記憶",
+        "story": "摩周丸は函館と青森の間で旅客と鉄道貨車を運び、青函連絡船が終航した1988年まで活躍しました。現在は函館駅近くの旧桟橋に係留され、操舵室や無線通信室、当時の資料を通して青函トンネル開業前の海上交通を伝えています。"
+      },
+      "en": {
+        "name": "Mashu Maru Museum Ship",
+        "type": "Harbor museum",
+        "subtitle": "The railway ferry across the strait",
+        "story": "Mashu Maru carried passengers and railway freight cars between Hakodate and Aomori until the ferry service ended in 1988. Moored at the former pier near Hakodate Station, the ship preserves its bridge, radio room and exhibits on transport before the Seikan Tunnel."
+      },
+      "thumbnail": "mashu-maru-thumb.webp",
+      "photos": [
+        "mashu-maru"
+      ],
+      "nightPhoto": "mashu-maru-night"
+    },
+    {
+      "id": "morning-market",
+      "area": "bay",
+      "coordinates": [
+        140.72522,
+        41.7724
+      ],
+      "source": "https://www.hakobura.jp/spots/694",
+      "zh-Hant": {
+        "name": "函館朝市",
+        "type": "市場與飲食",
+        "subtitle": "車站旁的海產市場",
+        "story": "函館朝市就在 JR 函館站旁。市集分布在幾條街道，以及站二市場、丼飯橫丁和朝市廣場等棚內空間。除了海產，也有蔬果與熟食；市場裡的攤檔和餐館讓人看見函館作為漁港的日常。"
+      },
+      "ja": {
+        "name": "函館朝市",
+        "type": "市場と食文化",
+        "subtitle": "駅前に広がる海産物市場",
+        "story": "JR函館駅のすぐそばに広がる朝市です。路面店の並ぶ通りのほか、駅二市場やどんぶり横丁、朝市ひろばにも店が集まります。魚介類から野菜や果物、総菜まで、港町の食卓を支える品々に出会えます。"
+      },
+      "en": {
+        "name": "Hakodate Morning Market",
+        "type": "Market and food",
+        "subtitle": "Seafood stalls beside the station",
+        "story": "The market spreads across several streets next to JR Hakodate Station. Indoor areas include Ekini Market, Donburi Yokocho and the Morning Market Square. Alongside seafood are produce and prepared dishes, giving a glimpse into everyday life in a fishing port."
+      },
+      "thumbnail": "morning-market-thumb.webp",
+      "photos": [
+        "morning-market",
+        "morning-market-interior"
+      ]
+    },
+    {
+      "id": "goryokaku-tower",
+      "area": "goryokaku",
+      "coordinates": [
+        140.754021,
+        41.794767
+      ],
+      "thumbnail": "goryokaku-tower-thumb.webp",
+      "photos": [
+        "goryokaku-tower"
+      ],
+      "source": "https://www.hakobura.jp/spots/470",
+      "zh-Hant": {
+        "name": "五稜郭塔",
+        "type": "展望地標",
+        "subtitle": "從高處看星形護城河",
+        "story": "五稜郭塔就在公園旁，上層展望台高約九十公尺。從這裡能看見五個稜角、護城河和市區街廓，也能透過展示了解幕末築城與箱館戰爭。"
+      },
+      "ja": {
+        "name": "五稜郭タワー",
+        "type": "展望施設",
+        "subtitle": "星形の堀を見下ろす",
+        "story": "公園のすぐ隣に建つ五稜郭タワー。上層の展望台は地上約90メートルで、五つの稜堡や堀、市街地を見渡せます。館内の展示では、幕末の築城や箱館戦争について学べます。"
+      },
+      "en": {
+        "name": "Goryōkaku Tower",
+        "type": "Observation tower",
+        "subtitle": "A bird’s-eye view of the star fort",
+        "story": "This tower stands beside Goryōkaku Park. Its upper observation deck, about 90 metres above ground, overlooks the fort’s five points, moat and surrounding streets. Exhibits explain the fort’s construction and the Battle of Hakodate."
+      }
+    },
+    {
+      "id": "goryokaku-park",
+      "area": "goryokaku",
+      "coordinates": [
+        140.755782,
+        41.797148
+      ],
+      "thumbnail": "goryokaku-park-thumb.webp",
+      "photos": [
+        "goryokaku-park"
+      ],
+      "source": "https://www.hakobura.jp/spots/555",
+      "zh-Hant": {
+        "name": "五稜郭公園",
+        "type": "國家特別史蹟",
+        "subtitle": "星形城郭與櫻花步道",
+        "story": "五稜郭是幕末建成的西式星形城郭，也是箱館戰爭的主要據點。1914 年起對外開放為公園。沿著護城河散步，可以從不同角度看見稜堡，春天還能欣賞沿岸櫻花。"
+      },
+      "ja": {
+        "name": "五稜郭公園",
+        "type": "特別史跡",
+        "subtitle": "星形の城郭と桜並木",
+        "story": "幕末に造られた西洋式の星形城郭で、箱館戦争の主要な拠点となりました。1914年に公園として一般に開放され、堀沿いを歩くと、角度を変えながら稜堡を眺められます。春には水辺に桜が咲きます。"
+      },
+      "en": {
+        "name": "Goryōkaku Park",
+        "type": "Special Historic Site",
+        "subtitle": "A star-shaped fort and cherry trees",
+        "story": "This Western-style star fort was built in the final years of the shogunate and became a major stronghold in the Battle of Hakodate. It opened to the public as a park in 1914. Walk beside the moat for different views of its bastions and spring cherry blossoms."
+      }
+    },
+    {
+      "id": "magistrate",
+      "area": "goryokaku",
+      "coordinates": [
+        140.757048,
+        41.796812
+      ],
+      "thumbnail": "magistrate-thumb.webp",
+      "photos": [
+        "magistrate"
+      ],
+      "source": "https://www.hakobura.jp/spots/502",
+      "zh-Hant": {
+        "name": "箱館奉行所",
+        "type": "歷史建築",
+        "subtitle": "五稜郭內的幕末官署",
+        "story": "幕府於 1864 年將箱館奉行所從今日的元町公園一帶遷入五稜郭，作為行政據點。原建物在箱館戰爭後拆除。2010 年完成部分復原，可以從屋頂、迴廊與木構看到當時官署的規模。"
+      },
+      "ja": {
+        "name": "箱館奉行所",
+        "type": "復元建築",
+        "subtitle": "五稜郭内の幕末の役所",
+        "story": "1864年、幕府は現在の元町公園付近にあった奉行所を五稜郭へ移しました。建物は箱館戦争の後に解体され、2010年に一部が復元されました。屋根や廊下、木組みを見ると、当時の役所の規模が伝わります。"
+      },
+      "en": {
+        "name": "Hakodate Magistrate’s Office",
+        "type": "Reconstructed building",
+        "subtitle": "A shogunate office inside Goryōkaku",
+        "story": "The shogunate moved its magistrate’s office from the area now occupied by Motomachi Park into Goryōkaku in 1864. The building was dismantled after the Battle of Hakodate. A partial reconstruction, completed in 2010, illustrates the scale of the former office."
+      }
+    },
+    {
+      "id": "tropical-garden",
+      "area": "yunokawa",
+      "coordinates": [
+        140.789501,
+        41.774006
+      ],
+      "thumbnail": "tropical-garden-thumb.webp",
+      "photos": [
+        "tropical-garden"
+      ],
+      "source": "https://www.hakobura.jp/spots/362",
+      "zh-Hant": {
+        "name": "函館市熱帶植物園",
+        "type": "植物園",
+        "subtitle": "玻璃溫室與冬日猴山",
+        "story": "湯之川海岸旁的植物園以玻璃溫室保存約三百種熱帶植物。除了在溫室欣賞熱帶花木，冬季也有機會看見日本獼猴在猴山的溫泉池裡取暖。"
+      },
+      "ja": {
+        "name": "函館市熱帯植物園",
+        "type": "植物園",
+        "subtitle": "ガラスの温室と冬のサル山",
+        "story": "湯の川の海辺にある植物園で、ガラス張りの温室に約300種の熱帯植物が育ちます。冬には、サル山の温泉でニホンザルが体を温める姿を見られることがあります。"
+      },
+      "en": {
+        "name": "Hakodate Tropical Botanical Garden",
+        "type": "Botanical garden",
+        "subtitle": "A glasshouse and wintering macaques",
+        "story": "A glasshouse beside the Yunokawa shoreline houses around 300 species of tropical plants. In winter, visitors may also see Japanese macaques warming themselves in the hot-spring pool at the garden’s monkey enclosure."
+      }
+    },
+    {
+      "id": "yunokawa-onsen",
+      "area": "yunokawa",
+      "coordinates": [
+        140.785677,
+        41.779558
+      ],
+      "thumbnail": "yunokawa-onsen-thumb.webp",
+      "photos": [
+        "yunokawa-onsen"
+      ],
+      "source": "https://www.hakobura.jp/spots/440",
+      "zh-Hant": {
+        "name": "湯之川溫泉足湯",
+        "type": "溫泉街",
+        "subtitle": "市電站旁的公共足湯",
+        "story": "湯巡舞台是湯之川溫泉站旁的公共足湯，2007 年開放。木造屋頂下有讓人停下來歇腳的泉池，等市電或走訪溫泉街途中都可順道經過。"
+      },
+      "ja": {
+        "name": "湯の川温泉足湯「湯巡り舞台」",
+        "type": "温泉街",
+        "subtitle": "市電のすぐそばの足湯",
+        "story": "市電の湯の川温泉電停近くに2007年にオープンした公共の足湯です。木造の屋根の下に湯船があり、市電を待つ合間や温泉街の散策途中にひと休みできます。"
+      },
+      "en": {
+        "name": "Yunokawa Onsen Footbath",
+        "type": "Hot-spring district",
+        "subtitle": "A public footbath by the tram stop",
+        "story": "Yumeguri Butai is a covered public footbath near the Yunokawa Onsen tram stop. It opened in 2007 and offers a place to pause while exploring the hot-spring district or waiting for a tram."
+      }
+    },
+    {
+      "id": "yukura",
+      "area": "yunokawa",
+      "coordinates": [
+        140.790827,
+        41.781847
+      ],
+      "thumbnail": "yukura-thumb.webp",
+      "photos": [
+        "yukura"
+      ],
+      "source": "https://www.hakobura.jp/spots/516",
+      "zh-Hant": {
+        "name": "湯倉神社",
+        "type": "神社",
+        "subtitle": "溫泉起源傳說",
+        "story": "湯倉神社在市電湯之川終點附近，被視為湯之川溫泉的守護神。相傳松前藩主幼時曾因泡湯而痊癒。現在，神社所在高地的下方立有紀念溫泉起源的石碑。"
+      },
+      "ja": {
+        "name": "湯倉神社",
+        "type": "神社",
+        "subtitle": "温泉の始まりを伝える社",
+        "story": "市電の湯の川終点に近く、湯の川温泉の守り神として親しまれる神社です。松前藩主が幼少時に温泉で病を癒やしたという伝承があり、境内下には温泉発祥の碑が立ちます。"
+      },
+      "en": {
+        "name": "Yukura Shrine",
+        "type": "Shinto shrine",
+        "subtitle": "A legend about the hot spring’s origins",
+        "story": "Near the Yunokawa tram terminus, Yukura Shrine has long been associated with the hot springs. According to local tradition, a young lord of the Matsumae clan recovered from illness after bathing in the waters. A stone monument below the shrine commemorates the origins of Yunokawa Onsen."
+      }
+    },
+    {
+      "id": "trappistine",
+      "area": "yunokawa",
+      "coordinates": [
+        140.822458,
+        41.787859
+      ],
+      "thumbnail": "trappistine-thumb.webp",
+      "photos": [
+        "trappistine"
+      ],
+      "source": "https://www.hakobura.jp/spots/504",
+      "zh-Hant": {
+        "name": "特拉普斯汀修道院",
+        "type": "宗教建築",
+        "subtitle": "山坡上的紅磚修道院",
+        "story": "八名修女從法國來到函館，在 1898 年創立日本第一座女子觀想修道院。走在門前，可以從庭園望向紅磚院舍，欣賞高牆與尖頂形成的輪廓。"
+      },
+      "ja": {
+        "name": "トラピスチヌ修道院",
+        "type": "宗教建築",
+        "subtitle": "丘の上のレンガ造りの修道院",
+        "story": "フランスから来た8人の修道女が1898年に開いた、日本初の女子観想修道院です。前庭からは、レンガの壁と尖塔が形づくる修道院の外観を眺められます。"
+      },
+      "en": {
+        "name": "Trappistine Convent",
+        "type": "Religious architecture",
+        "subtitle": "A brick convent on the hillside",
+        "story": "Eight nuns from France founded Japan’s first women’s contemplative convent here in 1898. The front garden offers a view of the convent’s brick walls and pointed towers."
+      }
+    },
+    {
+      "id": "shiryokaku",
+      "area": "north",
+      "coordinates": [
+        140.770765,
+        41.825377
+      ],
+      "thumbnail": "shiryokaku-thumb.webp",
+      "photos": [
+        "shiryokaku"
+      ],
+      "source": "https://www.city.hakodate.hokkaido.jp/docs/2018060800018/",
+      "zh-Hant": {
+        "name": "四稜郭",
+        "type": "國家史蹟",
+        "subtitle": "蝶形土壘與壕溝",
+        "story": "四稜郭位於五稜郭北方的緩坡台地。箱館戰爭期間，舊幕府軍在此修築防禦據點，以守護東照宮。沿低矮的土壘步行，可以看見如蝴蝶展翼的四角布局及外圍乾壕。"
+      },
+      "ja": {
+        "name": "四稜郭",
+        "type": "国指定史跡",
+        "subtitle": "蝶形の土塁と空堀",
+        "story": "五稜郭の北にある緩やかな台地の史跡です。箱館戦争の際、旧幕府軍が東照宮を守るために築きました。土塁の周りを歩くと、蝶が羽を広げたような四隅と外側の空堀が見えます。"
+      },
+      "en": {
+        "name": "Shiryōkaku Fort",
+        "type": "National Historic Site",
+        "subtitle": "Butterfly-shaped earthworks",
+        "story": "This hilltop outwork north of Goryōkaku was built by former shogunate forces during the Battle of Hakodate to protect Tōshōgū Shrine. Its low earthworks outline four points shaped like a butterfly’s wings, with a dry ditch beyond."
+      }
+    },
+    {
+      "id": "sasanagare-dam",
+      "area": "north",
+      "coordinates": [
+        140.771949,
+        41.834479
+      ],
+      "thumbnail": "sasanagare-dam-thumb.webp",
+      "photos": [
+        "sasanagare-dam"
+      ],
+      "source": "https://www.city.hakodate.hokkaido.jp/docs/2014022500484/",
+      "zh-Hant": {
+        "name": "笹流大壩前庭廣場",
+        "type": "水利遺產",
+        "subtitle": "赤川的扶壁式水壩",
+        "story": "笹流大壩位於函館北部赤川，1923 年完工，是日本首座扶壁式水壩，至今仍是函館的水源設施。從前庭草地望去，可以看到支撐壩體的一排排混凝土扶壁。"
+      },
+      "ja": {
+        "name": "笹流ダム前庭広場",
+        "type": "土木遺産",
+        "subtitle": "赤川のバットレスダム",
+        "story": "函館北部の赤川にある笹流ダムは、1923年に完成した日本初のバットレスダムです。今も函館の水源施設で、前庭の芝生から堤体を支えるコンクリートの扶壁が並ぶ姿を見上げられます。"
+      },
+      "en": {
+        "name": "Sasanagare Dam Forecourt",
+        "type": "Civil engineering heritage",
+        "subtitle": "Akagawa’s buttress dam",
+        "story": "Completed in 1923, Sasanagare Dam in northern Hakodate was Japan’s first buttress dam. It still serves the city’s water supply. From the grassy forecourt, look up at the row of concrete buttresses that support the dam wall."
+      }
+    },
+    {
+      "id": "toi",
+      "area": "east",
+      "coordinates": [
+        140.9633352,
+        41.7111173
+      ],
+      "source": "https://www.city.hakodate.hokkaido.jp/docs/2024030500093/",
+      "zh-Hant": {
+        "name": "舊戶井線拱橋",
+        "type": "鐵道遺構",
+        "subtitle": "汐首岬下的未完鐵路",
+        "story": "這條鐵路原計畫從五稜郭連至戶井，全長約 29 公里。工程於 1937 年開始，戰時停工，後來未再續建。汐首燈塔下的混凝土拱橋至今仍可從外部看見。"
+      },
+      "ja": {
+        "name": "旧戸井線アーチ橋",
+        "type": "鉄道遺構",
+        "subtitle": "汐首岬に残る未成線",
+        "story": "五稜郭と戸井を結ぶ約29キロの鉄道として1937年に着工しましたが、戦時中に工事が中断し、完成しませんでした。汐首岬灯台の下に、当時のコンクリートアーチ橋が残ります。"
+      },
+      "en": {
+        "name": "Former Toi Line Arch Bridge",
+        "type": "Railway heritage",
+        "subtitle": "An unfinished railway at Cape Shiokubi",
+        "story": "Construction began in 1937 on a roughly 29-kilometer railway from Goryokaku to Toi. Work halted during the war and never resumed. The concrete arches below Cape Shiokubi Lighthouse still mark the planned route."
+      },
+      "thumbnail": "toi-thumb.webp",
+      "photos": [
+        "toi"
+      ]
+    },
+    {
+      "id": "esan",
+      "area": "east",
+      "coordinates": [
+        141.165371,
+        41.803979
+      ],
+      "source": "https://www.hakobura.jp/spots/477",
+      "zh-Hant": {
+        "name": "惠山",
+        "type": "火山地景",
+        "subtitle": "半島東端的活火山",
+        "story": "惠山位於龜田半島東端，靠近火山口的裸露岩地與山腳的杜鵑花形成鮮明對比。山區屬於惠山道立自然公園，面向津輕海峽與太平洋。"
+      },
+      "ja": {
+        "name": "恵山",
+        "type": "火山景観",
+        "subtitle": "半島の東端にそびえる活火山",
+        "story": "亀田半島の東端にある活火山です。火口付近の荒々しい岩肌と、山麓のツツジが対照的です。恵山道立自然公園の一部で、津軽海峡と太平洋に面します。"
+      },
+      "en": {
+        "name": "Mount Esan",
+        "type": "Volcanic landscape",
+        "subtitle": "An active volcano at the tip of the peninsula",
+        "story": "Mount Esan rises at the eastern tip of the Kameda Peninsula. Exposed volcanic slopes contrast with the azaleas at its foot. The mountain is part of Esan Prefectural Natural Park, facing the Tsugaru Strait and the Pacific."
+      },
+      "thumbnail": "esan-thumb.webp",
+      "photos": [
+        "esan"
+      ]
+    },
+    {
+      "id": "esan-lighthouse",
+      "area": "east",
+      "coordinates": [
+        141.183611,
+        41.815278
+      ],
+      "source": "https://www.hakobura.jp/spots/589",
+      "zh-Hant": {
+        "name": "惠山岬燈塔",
+        "type": "海岸展望",
+        "subtitle": "椴法華的白色燈塔",
+        "story": "白色燈塔立在椴法華的岬角上，為經過這片海域的船隻導航。附近整建為燈塔公園，海側是太平洋，往陸地方向可望見惠山。"
+      },
+      "ja": {
+        "name": "恵山岬灯台",
+        "type": "海岸の展望",
+        "subtitle": "椴法華の白い灯台",
+        "story": "椴法華の岬に建つ白い灯台は、この海域を行き交う船の航行を支えています。周辺は灯台公園として整備され、海側には太平洋、陸側には恵山が広がります。"
+      },
+      "en": {
+        "name": "Cape Esan Lighthouse",
+        "type": "Coastal viewpoint",
+        "subtitle": "Todohokke’s white lighthouse",
+        "story": "This white lighthouse helps guide vessels around the Todohokke headland. The surrounding park looks out over the Pacific, with the slopes of Mount Esan rising inland."
+      },
+      "thumbnail": "esan-lighthouse-thumb.webp",
+      "photos": [
+        "esan-lighthouse"
+      ]
+    },
+    {
+      "id": "mizunashi",
+      "area": "east",
+      "coordinates": [
+        141.184333,
+        41.811111
+      ],
+      "source": "https://www.visit-hokkaido.jp/en/spa/spot/detail_10207.html",
+      "zh-Hant": {
+        "name": "水無海濱溫泉",
+        "type": "海岸地景",
+        "subtitle": "隨潮汐現身的露天浴池",
+        "story": "惠山岬的岩岸湧出天然溫泉，在礁石間匯入海水。海水漲起時會淹過浴池，退潮後浴池才露出，形成隨潮汐變換的海岸景色。"
+      },
+      "ja": {
+        "name": "水無海浜温泉",
+        "type": "海岸の風景",
+        "subtitle": "潮の干満で姿を変える露天風呂",
+        "story": "恵山岬の岩場から湧く温泉は、海水と混ざり合います。満潮時には湯船が海に沈み、潮が引くと再び姿を現す、潮の干満に結びついた海辺の風景です。"
+      },
+      "en": {
+        "name": "Mizunashi Seaside Hot Spring",
+        "type": "Coastal landscape",
+        "subtitle": "A rock pool shaped by the tides",
+        "story": "Hot spring water seeps through the rocks at Cape Esan and mixes with seawater. The tide covers the pool when it rises and reveals it again when it recedes, changing the shoreline from hour to hour."
+      },
+      "thumbnail": "mizunashi-thumb.webp",
+      "photos": [
+        "mizunashi",
+        "mizunashi-low-tide"
+      ]
+    },
+    {
+      "id": "jomon-center",
+      "area": "jomon",
+      "coordinates": [
+        140.94475,
+        41.927921
+      ],
+      "source": "https://www.city.hakodate.hokkaido.jp/docs/2014021000060/",
+      "zh-Hant": {
+        "name": "函館市繩文文化交流中心",
+        "type": "文化館",
+        "subtitle": "國寶中空土偶與垣之島遺址",
+        "story": "南茅部的文化館展示函館一帶的繩文文物，其中包括國寶「中空土偶」。館旁的垣之島遺址保有古代聚落和大型堆土遺構，是北海道與北東北繩文遺址群的一部分。"
+      },
+      "ja": {
+        "name": "函館市縄文文化交流センター",
+        "type": "文化施設",
+        "subtitle": "国宝の中空土偶と垣ノ島遺跡",
+        "story": "南茅部の施設では、国宝の中空土偶をはじめ、函館市内の縄文遺物を展示しています。隣接する垣ノ島遺跡には集落跡や大規模な盛土遺構が残り、北海道・北東北の縄文遺跡群の一部です。"
+      },
+      "en": {
+        "name": "Hakodate Jomon Culture Center",
+        "type": "Museum",
+        "subtitle": "The Hollow Dogu and Kakinoshima Site",
+        "story": "This museum in Minamikayabe displays Jomon finds from the Hakodate area, including the Hollow Dogu, a Japanese National Treasure. Neighboring Kakinoshima preserves evidence of a settlement and a large earthwork, and belongs to the Jomon Prehistoric Sites in Northern Japan."
+      },
+      "thumbnail": "jomon-center-thumb.webp",
+      "photos": [
+        "jomon-center",
+        "kakinoshima-view"
+      ]
+    },
+    {
+      "id": "ofune",
+      "area": "jomon",
+      "coordinates": [
+        140.925444,
+        41.957694
+      ],
+      "source": "https://jomon-japan.jp/learn/jomon-sites/ofune",
+      "zh-Hant": {
+        "name": "大船遺址",
+        "type": "繩文考古",
+        "subtitle": "海岸台地上的古代聚落",
+        "story": "大船遺址位於大舟川旁的海岸台地，面向太平洋。考古人員發現深達約 2.4 公尺的大型半地穴建築遺構，留下繩文中期定居生活的線索。"
+      },
+      "ja": {
+        "name": "大船遺跡",
+        "type": "縄文考古",
+        "subtitle": "海岸段丘の集落跡",
+        "story": "大舟川沿いの海岸段丘にある、太平洋に面した集落跡です。深さ約2.4メートルに達する大型の竪穴建物跡が見つかり、縄文時代中期の定住生活を伝えています。"
+      },
+      "en": {
+        "name": "Ofune Site",
+        "type": "Jomon archaeology",
+        "subtitle": "An ancient village on a coastal terrace",
+        "story": "The Ofune Site lies on a Pacific-facing terrace beside the Ofune River. Archaeologists uncovered large pit buildings, some reaching about 2.4 meters deep, offering evidence of settled life during the Middle Jomon period."
+      },
+      "thumbnail": "ofune-thumb.webp",
+      "photos": [
+        "ofune",
+        "ofune-archaeology"
+      ]
+    }
+  ]
+}
